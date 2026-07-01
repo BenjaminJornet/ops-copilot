@@ -989,8 +989,8 @@ wheels = [
 
 [[package]]
 name = "langchain-content-normalizer"
-version = "0.1.0"
-source = { git = "https://github.com/BenjaminJornet/langchain-content-normalizer.git?branch=main#c9662180298e0b3021cb6e2053c28193f8a66ac0" }
+version = "0.1.8"
+source = { git = "https://github.com/BenjaminJornet/langchain-content-normalizer.git?branch=main#e7742383dfb275b35046310beda5890f2edeb309" }
 
 [[package]]
 name = "langchain-core"
